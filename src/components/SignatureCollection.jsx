@@ -72,12 +72,13 @@ export default function SignatureCollection() {
               <div
                 onClick={() => setSelectedProduct(product)}
                 data-cursor="CUSTOMIZE"
-                style={{ background: product.cardGradient || product.accentBg }}
+                style={{ backgroundColor: product.accentBg }}
                 className="relative aspect-[4/4] cursor-pointer overflow-hidden p-3.5"
               >
                 <div
+                  style={product.isCutout ? { background: product.cardGradient } : undefined}
                   className={`h-full w-full overflow-hidden rounded-[1.4rem] ${
-                    product.isCutout ? 'flex items-center justify-center bg-transparent p-2' : 'bg-white'
+                    product.isCutout ? 'flex items-center justify-center p-2' : 'bg-white'
                   }`}
                 >
                   <img
