@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-cream: #faf6f0;
+  --color-vanilla: #f3ece1;
+  --color-espresso: #2b1810;
+  --color-cocoa: #5c4336;
+  --color-forest: #1b4d2e;
+  --color-caramel: #b45e26;
+  --color-rose: #df6c6c;
+  --color-matcha: #9aa818;
+  --color-amber: #e5931a;
+}
+
+@layer base {
+  html {
+    background-color: #faf6f0;
+    color: #2b1810;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #faf6f0;
+    color: #2b1810;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f3ece1;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #b45e26;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #1b4d2e;
+  }
+}
+
+.font-anton {
+  font-family: "Anton", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.glass-pill-light {
+  background: rgba(250, 246, 240, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(43, 24, 16, 0.12);
+}
+
+.glass-pill-dark {
+  background: rgba(27, 77, 46, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}

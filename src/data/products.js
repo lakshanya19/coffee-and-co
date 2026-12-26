@@ -1,0 +1,233 @@
+export const CAFE_MENU = [
+  // ================= FRAPPES (3) =================
+  {
+    id: 'ceremonial-matcha-frappe',
+    name: 'Ceremonial Matcha Frappe',
+    category: 'Frappes',
+    badge: 'NEW LAUNCH',
+    dietary: 'Veg',
+    price: 340,
+    weight: '380 ml',
+    origin: 'Uji, Kyoto',
+    roast: 'First-Harvest Green',
+    accentBg: '#9AA818',
+    accentPill: '#4E6B12',
+    image: './images/menu-matcha-frappe.jpg',
+    description:
+      'Premium Japanese ceremonial-grade matcha blended with chilled milk, ice, and a smooth creamy finish, topped with matcha dusting.',
+    notes: ['Sweet Matcha', 'Velvet Cream', 'Earthy Umami'],
+    addOns: [
+      { id: 'extra-matcha', name: 'Extra Matcha', price: 60, type: 'matcha-dust', visual: true },
+      { id: 'vanilla-syrup', name: 'Vanilla Syrup', price: 40, type: 'syrup', visual: false },
+      { id: 'oat-milk', name: 'Oat Milk', price: 50, type: 'milk', visual: false },
+      { id: 'whipped-cream', name: 'Whipped Cream', price: 45, type: 'whipped-cream', visual: true },
+      { id: 'extra-ice', name: 'Extra Ice', price: 0, type: 'ice', visual: true },
+    ],
+  },
+  {
+    id: 'golden-caramel-frappe',
+    name: 'Golden Caramel Frappe',
+    category: 'Frappes',
+    badge: 'BESTSELLER',
+    dietary: 'Veg',
+    price: 320,
+    weight: '380 ml',
+    origin: 'Antigua, Guatemala',
+    roast: 'Medium Espresso',
+    accentBg: '#E5931A',
+    accentPill: '#9F5E06',
+    image: './images/signature-caramel-pour.jpg',
+    description:
+      'Rich espresso blended with creamy milk and caramel, topped with whipped cream and golden caramel drizzle.',
+    notes: ['Burnt Caramel', 'Toasted Sugar', 'Silky Cream'],
+    addOns: [
+      { id: 'extra-caramel-drizzle', name: 'Extra Caramel Drizzle', price: 45, type: 'caramel-drizzle', visual: true },
+      { id: 'espresso-shot', name: 'Espresso Shot', price: 55, type: 'espresso', visual: false },
+      { id: 'vanilla-syrup', name: 'Vanilla Syrup', price: 40, type: 'syrup', visual: false },
+      { id: 'whipped-cream', name: 'Whipped Cream', price: 45, type: 'whipped-cream', visual: true },
+      { id: 'oat-milk', name: 'Oat Milk', price: 50, type: 'milk', visual: false },
+    ],
+  },
+  {
+    id: 'strawberry-cream-frappe',
+    name: 'Strawberry Cream Frappe',
+    category: 'Frappes',
+    badge: 'NEW LAUNCH',
+    dietary: 'Veg',
+    price: 330,
+    weight: '380 ml',
+    origin: 'Mahabaleshwar Farms',
+    roast: 'Caffeine-Free',
+    accentBg: '#DF6C6C',
+    accentPill: '#A93838',
+    image: './images/menu-strawberry-frappe.jpg',
+    description:
+      'Fresh strawberry puree blended with chilled milk and ice, topped with strawberry cream and fresh strawberry pieces.',
+    notes: ['Sun-Ripened Berry', 'Chantilly Cream', 'Bright & Sweet'],
+    addOns: [
+      { id: 'extra-strawberry-puree', name: 'Extra Strawberry Puree', price: 55, type: 'strawberry-puree', visual: true },
+      { id: 'strawberry-pieces', name: 'Strawberry Pieces', price: 60, type: 'strawberry-pieces', visual: true },
+      { id: 'vanilla-cream', name: 'Vanilla Cream', price: 45, type: 'whipped-cream', visual: true },
+      { id: 'whipped-cream', name: 'Whipped Cream', price: 45, type: 'whipped-cream', visual: true },
+      { id: 'oat-milk', name: 'Oat Milk', price: 50, type: 'milk', visual: false },
+    ],
+  },
+
+  // ================= COFFEE & SIGNATURE DRINKS (3) =================
+  {
+    id: 'spanish-vanilla-latte',
+    name: 'Spanish Vanilla Latte',
+    category: 'Coffee & Signature Drinks',
+    badge: 'SIGNATURE',
+    dietary: 'Veg',
+    price: 260,
+    weight: '280 ml',
+    origin: 'Huila, Colombia',
+    roast: 'Medium-Dark',
+    accentBg: '#B45E26',
+    accentPill: '#7A380F',
+    image: './images/menu-iced-americano.jpg',
+    description:
+      'Double espresso, creamy milk, and smooth Madagascar vanilla sweetness with a velvety microfoam finish.',
+    notes: ['Sweet Vanilla', 'Caramelized Milk', 'Rich Espresso'],
+    addOns: [
+      { id: 'extra-espresso-shot', name: 'Extra Espresso Shot', price: 55, type: 'espresso', visual: false },
+      { id: 'vanilla-syrup', name: 'Vanilla Syrup', price: 40, type: 'syrup', visual: false },
+      { id: 'oat-milk', name: 'Oat Milk', price: 50, type: 'milk', visual: false },
+      { id: 'extra-hot', name: 'Extra Hot', price: 0, type: 'temp', visual: false },
+    ],
+  },
+  {
+    id: 'classic-iced-americano',
+    name: 'Classic Iced Americano',
+    category: 'Coffee & Signature Drinks',
+    badge: 'CLASSIC',
+    dietary: 'Vegan',
+    price: 210,
+    weight: '320 ml',
+    origin: 'Chikmagalur Estate',
+    roast: 'Dark Roast',
+    accentBg: '#4A2C1D',
+    accentPill: '#2B1810',
+    image: './images/menu-black-iced.jpg',
+    description:
+      'Freshly brewed 9-bar double espresso poured over crystal ice and chilled filtered water for crisp clarity.',
+    notes: ['Dark Cacao', 'Toasted Almond', 'Clean Finish'],
+    addOns: [
+      { id: 'extra-espresso-shot', name: 'Extra Espresso Shot', price: 55, type: 'espresso', visual: false },
+      { id: 'vanilla-syrup', name: 'Vanilla Syrup', price: 40, type: 'syrup', visual: false },
+      { id: 'caramel-syrup', name: 'Caramel Syrup', price: 40, type: 'caramel-drizzle', visual: true },
+      { id: 'extra-ice', name: 'Extra Ice', price: 0, type: 'ice', visual: true },
+    ],
+  },
+  {
+    id: 'mocha-velvet',
+    name: 'Mocha Velvet',
+    category: 'Coffee & Signature Drinks',
+    badge: 'HOUSE FAVORITE',
+    dietary: 'Veg',
+    price: 280,
+    weight: '260 ml',
+    origin: 'Sul de Minas, Brazil',
+    roast: 'Medium-Dark',
+    accentBg: '#6B381E',
+    accentPill: '#44200E',
+    image: './images/signature-smoked-mocha.jpg',
+    description:
+      'Rich espresso, melted dark Belgian chocolate, and silky steamed milk dusted with fine cacao.',
+    notes: ['Melted Cacao', 'Velvet Cream', 'Roasted Espresso'],
+    addOns: [
+      { id: 'extra-chocolate', name: 'Extra Chocolate', price: 50, type: 'chocolate-sauce', visual: true },
+      { id: 'espresso-shot', name: 'Espresso Shot', price: 55, type: 'espresso', visual: false },
+      { id: 'whipped-cream', name: 'Whipped Cream', price: 45, type: 'whipped-cream', visual: true },
+      { id: 'oat-milk', name: 'Oat Milk', price: 50, type: 'milk', visual: false },
+    ],
+  },
+
+  // ================= DESSERTS & BITES (2) =================
+  {
+    id: 'chocolate-fudge-brownie',
+    name: 'Chocolate Fudge Brownie',
+    category: 'Desserts & Bites',
+    badge: 'WARM SERVED',
+    dietary: 'Eggless / Veg',
+    price: 220,
+    weight: '140 g',
+    origin: 'Single-Origin Cacao',
+    roast: 'Baked Fresh Daily',
+    accentBg: '#5C2C1D',
+    accentPill: '#3A190F',
+    image: './images/menu-chocolate-brownie.jpg',
+    description:
+      'Dense dark chocolate brownie baked with a crackly top and irresistibly soft fudgy centre.',
+    notes: ['70% Dark Chocolate', 'Gooey Center', 'Rich Butter'],
+    addOns: [
+      { id: 'vanilla-ice-cream', name: 'Vanilla Ice Cream', price: 75, type: 'ice-cream', visual: true },
+      { id: 'chocolate-sauce', name: 'Chocolate Sauce', price: 45, type: 'chocolate-sauce', visual: true },
+      { id: 'extra-fudge', name: 'Extra Fudge', price: 60, type: 'chocolate-sauce', visual: true },
+    ],
+  },
+  {
+    id: 'butter-croissant',
+    name: 'Butter Croissant',
+    category: 'Desserts & Bites',
+    badge: 'FRESH BAKED',
+    dietary: 'Veg',
+    price: 190,
+    weight: '95 g',
+    origin: 'French Laminated Dough',
+    roast: 'Golden Baked',
+    accentBg: '#C68B3A',
+    accentPill: '#8A5A17',
+    image: './images/menu-butter-croissant.jpg',
+    description:
+      'Golden, flaky, buttery French-style croissant laminated for 72 hours and baked to crisp honeycomb perfection.',
+    notes: ['Cultured Butter', 'Honeycomb Layers', 'Crisp Crust'],
+    addOns: [
+      { id: 'chocolate-filling', name: 'Chocolate Filling', price: 55, type: 'chocolate-sauce', visual: true },
+      { id: 'almond-topping', name: 'Almond Topping', price: 45, type: 'almonds', visual: true },
+      { id: 'butter', name: 'Butter', price: 25, type: 'butter', visual: true },
+    ],
+  },
+];
+
+// Export compatibility aliases for HeroSection & existing components
+export const SIGNATURE_PRODUCTS = CAFE_MENU;
+export const BEST_SELLERS = [];
+export const ALL_PRODUCTS = CAFE_MENU;
+
+export const EXPERIENCE_STAGES = [
+  {
+    id: 'roast',
+    step: '01',
+    title: 'Small-Batch Drum Roasting',
+    subtitle: '11 Minutes at 208°C',
+    description:
+      'Every micro-lot is profiled by hand in our cast-iron copper drum roaster. We track bean temperature to the tenth of a degree, halting right after first crack to caramelize natural sugars without charring.',
+    metricLabel: 'Peak Temp',
+    metricValue: '208.4°C',
+    image: './images/experience-roast.jpg',
+  },
+  {
+    id: 'grind',
+    step: '02',
+    title: 'Micron-Level Precision Grinding',
+    subtitle: '83mm Flat Titanium Burrs',
+    description:
+      'Ground seconds before extraction through temperature-stabilized flat burrs. Uniform particle distribution ensures water flows evenly through the puck, unlocking sweetness without bitterness.',
+    metricLabel: 'Particle Target',
+    metricValue: '280 µm',
+    image: './images/experience-grind.jpg',
+  },
+  {
+    id: 'extract',
+    step: '03',
+    title: '9-Bar Thermal Extraction',
+    subtitle: '29 Seconds of Liquid Gold',
+    description:
+      '93°C mineral-balanced water meets 19.5g of freshly tamped coffee under profiled pressure. The result is a syrupy, tiger-striped crema ribbon suspended in pure aromatic oils.',
+    metricLabel: 'Yield Ratio',
+    metricValue: '1 : 2.1',
+    image: './images/experience-extract.jpg',
+  },
+];
