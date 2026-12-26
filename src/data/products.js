@@ -135,7 +135,7 @@ export const CAFE_MENU = [
     roast: 'Medium-Dark',
     accentBg: '#6B381E',
     accentPill: '#44200E',
-    image: './images/signature-smoked-mocha.jpg',
+    image: './images/frappe-mocha-studio.jpg',
     description:
       'Rich espresso, melted dark Belgian chocolate, and silky steamed milk dusted with fine cacao.',
     notes: ['Melted Cacao', 'Velvet Cream', 'Roasted Espresso'],
