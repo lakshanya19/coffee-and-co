@@ -177,12 +177,12 @@ function FloatingCaramelCube({ className }) {
 
 function FlavorAtmosphereProps({ flavorId }) {
   const spots = [
-    { pos: 'top-[22%] left-[7%]', size: 'h-16 w-14 sm:h-20 sm:w-16', rot: -22, delay: 0.05 },
-    { pos: 'top-[48%] left-[12%]', size: 'h-12 w-10 sm:h-14 sm:w-12', rot: 28, delay: 0.12 },
-    { pos: 'top-[20%] right-[7%]', size: 'h-16 w-14 sm:h-20 sm:w-16', rot: 20, delay: 0.08 },
-    { pos: 'top-[46%] right-[12%]', size: 'h-12 w-10 sm:h-14 sm:w-12', rot: -26, delay: 0.15 },
-    { pos: 'bottom-[24%] left-[5%]', size: 'h-10 w-9 sm:h-12 sm:w-10', rot: -14, delay: 0.18 },
-    { pos: 'bottom-[22%] right-[5%]', size: 'h-10 w-9 sm:h-12 sm:w-10', rot: 32, delay: 0.2 },
+    { pos: 'top-[14%] left-[4%] md:top-[22%] md:left-[7%]', size: 'h-12 w-10 sm:h-16 sm:w-14 md:h-20 md:w-16', rot: -22, delay: 0.05 },
+    { pos: 'top-[36%] left-[2%] md:top-[48%] md:left-[12%]', size: 'h-9 w-8 sm:h-12 sm:w-10 md:h-14 md:w-12', rot: 28, delay: 0.12 },
+    { pos: 'top-[13%] right-[4%] md:top-[20%] md:right-[7%]', size: 'h-12 w-10 sm:h-16 sm:w-14 md:h-20 md:w-16', rot: 20, delay: 0.08 },
+    { pos: 'top-[34%] right-[2%] md:top-[46%] md:right-[12%]', size: 'h-9 w-8 sm:h-12 sm:w-10 md:h-14 md:w-12', rot: -26, delay: 0.15 },
+    { pos: 'bottom-[34%] left-[3%] md:bottom-[24%] md:left-[5%]', size: 'h-8 w-7 sm:h-10 sm:w-9 md:h-12 md:w-10', rot: -14, delay: 0.18 },
+    { pos: 'bottom-[32%] right-[3%] md:bottom-[22%] md:right-[5%]', size: 'h-8 w-7 sm:h-10 sm:w-9 md:h-12 md:w-10', rot: 32, delay: 0.2 },
   ];
 
   const renderProp = (idx) => {
@@ -206,7 +206,7 @@ function FlavorAtmosphereProps({ flavorId }) {
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
         transition={{ duration: 0.35 }}
-        className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden md:block"
+        className="pointer-events-none absolute inset-0 z-10 overflow-hidden"
       >
         {spots.map((s, idx) => (
           <motion.div
@@ -268,11 +268,11 @@ export default function HeroSection({ onExplore }) {
 
       {/* Main Stage: tight vertical fit so COFFEE + big wider drinks fit cleanly in a single viewport */}
       <div className="relative mx-auto flex w-full max-w-7xl flex-1 items-end justify-center px-4 sm:px-6 lg:px-10">
-        {/* Giant Background COFFEE Typography (tightly framed behind cups) */}
-        <div className="pointer-events-none absolute inset-x-0 top-[48%] z-0 flex -translate-y-1/2 items-center justify-center select-none">
+        {/* Giant Background COFFEE Typography — ~95% height of Hero stage */}
+        <div className="pointer-events-none absolute inset-x-0 inset-y-0 z-0 flex items-center justify-center overflow-hidden select-none">
           <h1
             style={{ fontFamily: '"Anton", sans-serif' }}
-            className="text-center text-[38vw] leading-[0.78] tracking-[0.01em] text-[#FAF6F0]/95 uppercase drop-shadow-[0_18px_45px_rgba(0,0,0,0.16)] sm:text-[34vw] lg:text-[28vw] xl:text-[26vw]"
+            className="text-center text-[39vw] leading-[0.75] tracking-[0.01em] text-[#FAF6F0]/95 uppercase origin-center scale-y-[1.85] sm:scale-y-[1.6] lg:scale-y-[1.35] drop-shadow-[0_18px_45px_rgba(0,0,0,0.16)] sm:text-[34vw] lg:text-[28vw] xl:text-[26vw]"
           >
             COFFEE
           </h1>
@@ -290,7 +290,7 @@ export default function HeroSection({ onExplore }) {
               handleStep(-1);
             }
           }}
-          className="relative z-20 flex h-[410px] w-full cursor-grab items-end justify-center overflow-hidden active:cursor-grabbing sm:h-[470px] lg:h-[520px]"
+          className="relative z-20 flex h-[450px] w-full cursor-grab items-end justify-center overflow-hidden active:cursor-grabbing sm:h-[490px] lg:h-[520px]"
         >
           {HERO_FLAVORS.map((flavor, idx) => {
             const slot = getRelativeSlot(idx);
@@ -339,8 +339,8 @@ export default function HeroSection({ onExplore }) {
                 {/* Wider, fuller-bodied transparent cutout frappe */}
                 <div
                   className={`relative flex items-end justify-center ${isCenter
-                    ? 'h-[470px] w-[420px] sm:h-[530px] sm:w-[490px] lg:h-[600px] lg:w-[560px]'
-                    : 'h-[370px] w-[330px] sm:h-[420px] sm:w-[380px] lg:h-[470px] lg:w-[420px]'
+                    ? 'h-[530px] w-[440px] sm:h-[550px] sm:w-[490px] lg:h-[600px] lg:w-[560px]'
+                    : 'h-[395px] w-[340px] sm:h-[420px] sm:w-[380px] lg:h-[470px] lg:w-[420px]'
                     }`}
                 >
                   <img

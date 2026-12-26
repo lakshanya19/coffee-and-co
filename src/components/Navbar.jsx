@@ -45,7 +45,7 @@ export default function Navbar({ onNavigate }) {
             className={`relative flex items-center justify-between rounded-full px-5 py-2.5 transition-all duration-500 ${
               scrolled
                 ? 'glass-pill shadow-[0_12px_40px_rgba(0,0,0,0.45)]'
-                : 'border border-transparent bg-transparent'
+                : 'border border-white/20 bg-black/25 shadow-[0_10px_30px_rgba(0,0,0,0.28)] backdrop-blur-md md:border-transparent md:bg-transparent md:shadow-none md:backdrop-blur-none'
             }`}
           >
             {/* Circular Badge Logo matching video */}
