@@ -72,7 +72,7 @@ export default function SignatureCollection() {
               <div
                 onClick={() => setSelectedProduct(product)}
                 data-cursor="CUSTOMIZE"
-                style={{ backgroundColor: product.accentBg }}
+                style={{ background: product.cardGradient || product.accentBg }}
                 className="relative aspect-[4/4] cursor-pointer overflow-hidden p-3.5"
               >
                 <div

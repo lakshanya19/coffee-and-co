@@ -268,7 +268,7 @@ export default function ProductModal() {
 
             {/* Left Live Preview with Animated Add-On Toppings */}
             <div
-              style={{ backgroundColor: selectedProduct.accentBg || '#F3ECE1' }}
+              style={{ background: selectedProduct.cardGradient || selectedProduct.accentBg || '#F3ECE1' }}
               className="relative flex aspect-[4/3] items-center justify-center md:col-span-6 md:aspect-auto md:min-h-[480px]"
             >
               <img
