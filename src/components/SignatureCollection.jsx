@@ -75,12 +75,20 @@ export default function SignatureCollection() {
                 style={{ backgroundColor: product.accentBg }}
                 className="relative aspect-[4/4] cursor-pointer overflow-hidden p-3.5"
               >
-                <div className="h-full w-full overflow-hidden rounded-[1.4rem] bg-white">
+                <div
+                  className={`h-full w-full overflow-hidden rounded-[1.4rem] ${
+                    product.isCutout ? 'flex items-center justify-center bg-transparent p-2' : 'bg-white'
+                  }`}
+                >
                   <img
                     src={product.image}
                     alt={product.name}
                     decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-106"
+                    className={`h-full w-full transition-transform duration-500 ease-out group-hover:scale-106 ${
+                      product.isCutout
+                        ? 'object-contain drop-shadow-[0_18px_28px_rgba(0,0,0,0.3)]'
+                        : 'object-cover'
+                    }`}
                   />
                 </div>
 

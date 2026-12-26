@@ -269,12 +269,16 @@ export default function ProductModal() {
             {/* Left Live Preview with Animated Add-On Toppings */}
             <div
               style={{ backgroundColor: selectedProduct.accentBg || '#F3ECE1' }}
-              className="relative aspect-[4/3] md:col-span-6 md:aspect-auto md:min-h-[480px]"
+              className="relative flex aspect-[4/3] items-center justify-center md:col-span-6 md:aspect-auto md:min-h-[480px]"
             >
               <img
                 src={selectedProduct.image}
                 alt={selectedProduct.name}
-                className="h-full w-full object-cover"
+                className={
+                  selectedProduct.isCutout
+                    ? 'h-[90%] w-[90%] object-contain drop-shadow-[0_24px_36px_rgba(0,0,0,0.35)]'
+                    : 'h-full w-full object-cover'
+                }
               />
               <VisualToppingLayers selectedAddOns={selectedAddOns} />
 

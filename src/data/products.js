@@ -12,7 +12,8 @@ export const CAFE_MENU = [
     roast: 'First-Harvest Green',
     accentBg: '#9AA818',
     accentPill: '#4E6B12',
-    image: './images/menu-matcha-frappe.jpg',
+    image: './images/hero-cutout-matcha.png',
+    isCutout: true,
     description:
       'Premium Japanese ceremonial-grade matcha blended with chilled milk, ice, and a smooth creamy finish, topped with matcha dusting.',
     notes: ['Sweet Matcha', 'Velvet Cream', 'Earthy Umami'],
@@ -36,7 +37,8 @@ export const CAFE_MENU = [
     roast: 'Medium Espresso',
     accentBg: '#E5931A',
     accentPill: '#9F5E06',
-    image: './images/signature-caramel-pour.jpg',
+    image: './images/hero-cutout-caramel.png',
+    isCutout: true,
     description:
       'Rich espresso blended with creamy milk and caramel, topped with whipped cream and golden caramel drizzle.',
     notes: ['Burnt Caramel', 'Toasted Sugar', 'Silky Cream'],
@@ -60,7 +62,8 @@ export const CAFE_MENU = [
     roast: 'Caffeine-Free',
     accentBg: '#DF6C6C',
     accentPill: '#A93838',
-    image: './images/menu-strawberry-frappe.jpg',
+    image: './images/hero-cutout-strawberry.png',
+    isCutout: true,
     description:
       'Fresh strawberry puree blended with chilled milk and ice, topped with strawberry cream and fresh strawberry pieces.',
     notes: ['Sun-Ripened Berry', 'Chantilly Cream', 'Bright & Sweet'],
