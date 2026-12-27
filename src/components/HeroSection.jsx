@@ -347,6 +347,9 @@ export default function HeroSection({ onExplore }) {
                     src={flavor.image}
                     alt={flavor.name}
                     draggable={false}
+                    loading="eager"
+                    decoding="sync"
+                    fetchPriority={isCenter ? 'high' : 'auto'}
                     className="h-full w-full scale-x-[1.12] select-none object-contain drop-shadow-[0_28px_40px_rgba(0,0,0,0.38)]"
                   />
 
